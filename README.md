@@ -4,8 +4,8 @@
 
 Fillr reads your academic profile once and autofills every placement registration form — percentages, dropdowns, radios — in a single click. Powered by weighted keyword matching, confidence scoring, and dynamic field mapping.
 
+[![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Published-brightgreen.svg)](https://chromewebstore.google.com/detail/fillr-%E2%80%93-placement-form-au/cicemomehhbojaaemfldindpdgpfllmi)
 [![Version](https://img.shields.io/badge/version-2.0.0--beta-blue.svg)](https://github.com/Kartiik7/Fillrv2)
-[![Chrome Extension](https://img.shields.io/badge/Chrome-Extension-green.svg)](https://github.com/Kartiik7/Fillrv2)
 [![License](https://img.shields.io/badge/license-ISC-orange.svg)](LICENSE)
 
 ---
@@ -430,7 +430,7 @@ npm run test:watch    # Watch mode
 ## 🚀 Deployment
 
 ### Production URLs
-- **Frontend**: https://fillr-v2.netlify.app
+- **Frontend**: https://fillr.kartikpatel.tech (custom domain → Netlify)
 - **Backend API**: https://fillrv2.onrender.com
 
 ### Backend (Node.js on Render)
@@ -496,11 +496,10 @@ This creates `fillr-extension-v2.0.0-beta.zip` in the project root.
 4. Upload the generated ZIP file
 5. Publish release
 
-#### Submit to Chrome Web Store (Optional)
-1. Visit [Chrome Web Store Developer Dashboard](https://chrome.google.com/webstore/devconsole)
-2. Upload `fillr-extension-v2.0.0-beta.zip`
-3. Complete store listing
-4. Submit for review (3-7 days)
+#### Published on Chrome Web Store
+Available for install: https://chromewebstore.google.com/detail/fillr-%E2%80%93-placement-form-au/cicemomehhbojaaemfldindpdgpfllmi
+
+For future updates: package via the build script, then upload the new ZIP as a new version in the [Developer Dashboard](https://chrome.google.com/webstore/devconsole).
 
 ---
 
@@ -508,6 +507,7 @@ This creates `fillr-extension-v2.0.0-beta.zip` in the project root.
 
 - **JWT Authentication**: Secure token-based auth
 - **Password Hashing**: bcrypt with salt rounds
+- **API Key Auth**: UUIDv4 keys, bcrypt-hashed with 90-day TTL; SHA-256 lookup hash narrows the search to O(1) before the constant-time bcrypt comparison
 - **Rate Limiting**: 60 requests per 15 minutes
 - **Input Sanitization**: MongoDB injection protection
 - **Helmet.js**: HTTP security headers
