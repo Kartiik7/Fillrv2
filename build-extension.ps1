@@ -5,7 +5,7 @@ Write-Host ""
 Write-Host "[*] Building Fillr Extension Package..." -ForegroundColor Cyan
 
 # Navigate to extension directory
-$extensionPath = Join-Path $PSScriptRoot "extension"
+$extensionPath = Join-Path $PSScriptRoot "chrome"
 $outputZip = Join-Path $PSScriptRoot "fillr-extension-v2.0.0-beta.zip"
 
 # Remove old ZIP if exists

@@ -7,7 +7,7 @@ echo -e "\033[1;36m🔧 Building Fillr Extension Package...\033[0m"
 
 # Set paths
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-EXTENSION_PATH="$SCRIPT_DIR/extension"
+EXTENSION_PATH="$SCRIPT_DIR/chrome"
 OUTPUT_ZIP="$SCRIPT_DIR/fillr-extension-v2.0.0-beta.zip"
 
 # Remove old ZIP if exists

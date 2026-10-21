@@ -18,4 +18,9 @@ const ENV = Object.freeze({
    * Must match GOOGLE_CLIENT_ID in server .env
    */
   GOOGLE_CLIENT_ID: 'your-google-client-id.apps.googleusercontent.com',
+
+  /** Browser installation and manual package links */
+  CHROME_LINK: 'https://chromewebstore.google.com/detail/fillr-%E2%80%93-placement-form-au/cicemomehhbojaaemfldindpdgpfllmi',
+  EDGE_LINK: 'https://chromewebstore.google.com/detail/fillr-%E2%80%93-placement-form-au/cicemomehhbojaaemfldindpdgpfllmi',
+  ZIP_LINK: 'https://github.com/Kartiik7/Fillrv2/releases/download/v2.0.0-beta/fillr-extension-v2.0.0-beta.zip',
 });

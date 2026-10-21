@@ -71,7 +71,7 @@ Fillr/
 │   ├── js/                 # JavaScript modules (API, field mappings)
 │   └── assets/             # Images, icons, favicon
 │
-├── extension/              # Chrome extension
+├── chrome/              # Chrome extension
 │   ├── manifest.json       # Extension configuration
 │   ├── popup.html          # Extension popup UI
 │   ├── popup.js            # Popup logic
@@ -132,7 +132,7 @@ chmod +x setup-env.sh
 
 This creates:
 - `client/env.js` from `client/env.example.js`
-- `extension/env.js` from `extension/env.example.js`
+- `chrome/env.js` from `chrome/env.example.js`
 
 **Manual Setup:**
 ```bash
@@ -140,7 +140,7 @@ This creates:
 cp client/env.example.js client/env.js
 
 # Extension
-cp extension/env.example.js extension/env.js
+cp chrome/env.example.js chrome/env.js
 ```
 
 Then edit each file with your configuration.
@@ -223,13 +223,13 @@ const ENV = Object.freeze({
 ### 5. Extension Setup
 
 #### Configure Extension Environment
-Create `extension/env.js` from the example:
+Create `chrome/env.js` from the example:
 ```bash
-cd extension
+cd chrome
 cp env.example.js env.js
 ```
 
-Edit `extension/env.js` with your backend URL:
+Edit `chrome/env.js` with your backend URL:
 ```javascript
 var ENV = Object.freeze({
   API_URL: 'http://localhost:5000',
@@ -240,7 +240,7 @@ var ENV = Object.freeze({
 1. Open Chrome → `chrome://extensions/`
 2. Enable **Developer mode** (top-right toggle)
 3. Click **Load unpacked**
-4. Select the `extension/` folder
+4. Select the `chrome/` folder
 5. Extension icon appears in toolbar
 
 ---

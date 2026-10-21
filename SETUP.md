@@ -17,8 +17,8 @@ Fillr uses environment-specific configuration files to keep sensitive data (API 
 - **Contains**: API URL, Google Client ID
 
 ### Extension
-- **File**: `extension/env.js`
-- **Template**: `extension/env.example.js`
+- **File**: `chrome/env.js`
+- **Template**: `chrome/env.example.js`
 - **Contains**: Backend API URL
 
 ## ⚡ Quick Setup
@@ -43,7 +43,7 @@ chmod +x setup-env.sh
 cp client/env.example.js client/env.js
 
 # Extension
-cp extension/env.example.js extension/env.js
+cp chrome/env.example.js chrome/env.js
 
 # Server (create manually)
 # Use template below
@@ -66,7 +66,7 @@ const ENV = Object.freeze({
 });
 ```
 
-### 2. Extension (`extension/env.js`)
+### 2. Extension (`chrome/env.js`)
 
 ```javascript
 var ENV = Object.freeze({
@@ -184,7 +184,7 @@ Frontend: `http://127.0.0.1:5500/pages/` or `http://localhost:3000/pages/`
 ### 3. Extension
 1. Open Chrome → `chrome://extensions/`
 2. Enable **Developer mode**
-3. **Load unpacked** → Select `extension/` folder
+3. **Load unpacked** → Select `chrome/` folder
 4. Pin extension to toolbar
 
 ## 🐛 Troubleshooting
