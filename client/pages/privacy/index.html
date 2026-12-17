@@ -83,7 +83,7 @@
 
   <div class="legal-hero">
     <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: February 20, 2026 &nbsp;·&nbsp; Version 1.0</p>
+    <p class="meta">Last updated: October 24, 2026 &nbsp;·&nbsp; Version 1.1</p>
   </div>
 
   <div class="legal-wrap">
@@ -95,7 +95,7 @@
 
       <div class="legal-section">
         <h2>1. Who We Are</h2>
-        <p>Fillr is a Chrome Extension and web application that helps students and job seekers autofill placement and academic application forms. We take data privacy seriously and are committed to complying with applicable data protection laws, including the General Data Protection Regulation (GDPR) where relevant.</p>
+        <p>Fillr is a browser extension for Chromium-based browsers, including Google Chrome and Microsoft Edge, together with a web application that helps students and job seekers autofill placement and academic application forms. We take data privacy seriously and are committed to complying with applicable data protection laws, including the General Data Protection Regulation (GDPR) where relevant.</p>
         <p>For questions about this policy, please contact us through the project's official channels.</p>
       </div>
 
@@ -136,7 +136,7 @@
         <h2>3. How We Use Your Data</h2>
         <p>We use your data strictly for the following purposes:</p>
         <ul>
-          <li><strong>Autofill:</strong> Populate detected form fields in your browser with your stored profile data</li>
+          <li><strong>Autofill:</strong> Populate detected form fields in your browser with your stored profile data when you choose to scan or autofill a page</li>
           <li><strong>Authentication:</strong> Verify your identity when you log in or make API requests</li>
           <li><strong>Account management:</strong> Allow you to view, edit, and delete your profile</li>
           <li><strong>Security:</strong> Detect and prevent unauthorized access</li>
@@ -165,19 +165,22 @@
           <li>API access is protected by JWT tokens with a 7-day expiry</li>
           <li>All API endpoints are rate-limited to prevent brute-force attacks</li>
           <li>Input validation prevents injection attacks (NoSQL injection, XSS)</li>
-          <li>The Chrome Extension stores your JWT in <code>chrome.storage.local</code>, which is not accessible to web pages</li>
+          <li>The browser extension stores your authentication information in extension-isolated storage (<code>chrome.storage.local</code> / <code>browser.storage.local</code>), which is not accessible to ordinary web pages</li>
         </ul>
         <h3>5.3 Retention</h3>
         <p>Your data is retained for as long as your account is active. When you delete your account, all associated data is permanently and irreversibly deleted from our database with no backup retention.</p>
       </div>
 
       <div class="legal-section">
-        <h2>6. Chrome Extension &amp; Browser Data</h2>
-        <p>The Fillr Chrome Extension operates as follows:</p>
+        <h2>6. Browser Extension &amp; Browser Data</h2>
+        <p>The Fillr extension operates in supported Chromium-based browsers, including Google Chrome and Microsoft Edge, as follows:</p>
         <ul>
-          <li><strong>Form scanning:</strong> The extension reads visible form fields on the current web page to detect labels and field types. It does not capture or transmit page content to our servers.</li>
-          <li><strong>Token storage:</strong> Your JWT is stored in <code>chrome.storage.local</code> — isolated from web page JavaScript and not accessible to websites you visit.</li>
-          <li><strong>API calls:</strong> Authenticated API calls are made through the background service worker, ensuring your token is never exposed to page scripts.</li>
+          <li><strong>Form scanning:</strong> When you choose to scan or autofill, the extension reads visible form fields on the current web page to detect labels and field types. It does not capture or transmit general page content to our servers.</li>
+          <li><strong>Profile use:</strong> The extension requests your saved profile from the Fillr API and uses it locally to suggest or fill matching fields. Values are placed into fields only as part of the autofill action you initiate.</li>
+          <li><strong>Authentication information:</strong> Your extension API key and JWT are stored in extension-isolated storage (<code>chrome.storage.local</code> / <code>browser.storage.local</code>) and are not exposed to web pages or content scripts.</li>
+          <li><strong>API calls:</strong> Authenticated API calls are made through the extension's background service worker, ensuring authentication information is not exposed to page scripts.</li>
+          <li><strong>Learned mappings:</strong> If enabled through your use of the extension, site-specific field mappings and configuration cache are stored locally in extension storage to improve future matching.</li>
+          <li><strong>Permissions:</strong> The extension uses storage for local settings and authentication information, active-tab and scripting access when you initiate scanning or autofill, and access to supported Google Forms pages for its form-filling feature.</li>
           <li><strong>No tracking:</strong> The extension does not track your browsing history or behaviour.</li>
         </ul>
       </div>
@@ -245,4 +248,3 @@
 
 </body>
 </html>
-

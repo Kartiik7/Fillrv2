@@ -49,7 +49,7 @@ Manifest differences (done by `scripts/make-edge-manifest.js`):
   - Host `https://docs.google.com/forms/*` — auto-run the content script on Google Forms
 - [ ] **Remote code:** No
 - [ ] **Data usage:** declare personal info the extension handles (name, email, phone, address, DOB, gender, academic scores, IDs, links) and authentication info; certify per the checkboxes. Must match the privacy policy.
-- [ ] **Privacy policy URL:** `https://fillr.kartikpatel.tech` privacy page (`client/pages/privacy`). **Edit first:** it currently says "Chrome Extension" and was last updated Feb 20, 2026. Mention Edge/Chromium browsers, and make sure the page is live
+- [x] **Privacy policy URL:** `https://fillr.kartikpatel.tech/privacy` — updated October 24, 2026 (Version 1.1) to cover Edge/Chromium browsers, extension-isolated authentication storage, profile use, learned mappings, and extension permissions. Confirm the deployed page reflects this source change before submission.
 - [ ] Listing: description ≥ 250 chars, logo 300×300 (min 128×128), optional tiles 440×280 / 1400×560, up to 6 screenshots (1280×800 or 640×480)
 - [ ] Don't use "Chrome" branding in listing text or screenshots
 - [ ] Notes for certification: provide a test account (email + password or API key) and a sample Google Form URL
